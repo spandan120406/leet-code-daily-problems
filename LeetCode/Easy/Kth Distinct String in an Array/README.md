@@ -5,10 +5,10 @@
 | **Platform** | LeetCode |
 | **Difficulty** | Easy |
 | **Language** | python3 |
-| **Solved On** | December 30, 2026 |
+| **Solved On** | December 31, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/kth-distinct-string-in-an-array/) |
-| **Runtime** | 453 ms |
-| **Memory** | 19.3 MB |
+| **Runtime** | 528 ms |
+| **Memory** | 19.6 MB |
 
 ## Problem Description
 
